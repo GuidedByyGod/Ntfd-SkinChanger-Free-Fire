@@ -1,6 +1,6 @@
 ﻿# COMBOXRC SKINS
 
-Catálogo e pacotes de skins do **COMBOXRC Asset Manager** para download direto pelo app.
+Catálogo e pacotes de skins do **Ntfd Skin Changer Asset Manager** para download direto pelo app.
 
 ## URLs
 
