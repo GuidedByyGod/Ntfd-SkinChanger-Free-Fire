@@ -362,8 +362,6 @@
       "name": "BANNER ANGELICAL"
     },
     {
-      "id": "yuri22",
-      "name": "YURI 22",
       "character": "luqueta",
       "content": {
         "files": 1,
@@ -371,10 +369,12 @@
         "total_size": 1202382
       },
       "download": {
-        "sha256": "e77612d372bcd274a7fa5026b052225627ba593c5c3593bc88bc3d168cd474b3",
-        "size": 1200966,
+        "sha256": "4310386c6a749684347cd7f8a1ad092c909f45e439a13de78160c37a790d46ab",
+        "size": 1162476,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/yuri22.zip"
-      }
+      },
+      "id": "yuri22",
+      "name": "YURI 22"
     },
     {
       "character": "alok-despertado",
@@ -437,8 +437,6 @@
       "name": "CJ"
     },
     {
-      "id": "messi",
-      "name": "MESSI",
       "character": "luqueta",
       "content": {
         "files": 1,
@@ -446,10 +444,12 @@
         "total_size": 1202382
       },
       "download": {
-        "sha256": "55e2a1166b5c5868fd7a1653a748a6271ab96b41147757d6f1b0e5c8db6f4b41",
-        "size": 978135,
+        "sha256": "bc3e1f049fb21cc8f871dd12859ac974d093b6c95af03de85855dc1b6331ca4e",
+        "size": 991792,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/messi.zip"
-      }
+      },
+      "id": "messi",
+      "name": "MESSI"
     },
     {
       "character": "shiro",
@@ -467,8 +467,6 @@
       "name": "ALOK PICA"
     },
     {
-      "id": "bolsonaro",
-      "name": "BOLSONARO",
       "character": "luqueta",
       "content": {
         "files": 1,
@@ -476,10 +474,12 @@
         "total_size": 1202382
       },
       "download": {
-        "sha256": "723e9994b7e6f98486ebad8bae0f822a2cb991346b4822a146a67aabf72053d9",
-        "size": 1200101,
+        "sha256": "40797011c96fade2785d79821442bfb7baee904bf0fb446bac0a37c66860a3f8",
+        "size": 1192392,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/bolsonaro.zip"
-      }
+      },
+      "id": "bolsonaro",
+      "name": "BOLSONARO"
     },
     {
       "character": "shiro",
@@ -497,8 +497,6 @@
       "name": "LULA PICANHA"
     },
     {
-      "id": "zepilintra",
-      "name": "ZÉ PILINTRA",
       "character": "luqueta",
       "content": {
         "files": 1,
@@ -506,14 +504,14 @@
         "total_size": 1202382
       },
       "download": {
-        "sha256": "9eb1717212afc8f5630f03ea70a569c82f4c11a88dd1103666d5d9c4b3bcdaa4",
-        "size": 1202370,
+        "sha256": "bd46e2b63bd294a5c36b4e9ffffac0123050ce163e5643f0dff5ae5209b3db19",
+        "size": 1197834,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/zepilintra.zip"
-      }
+      },
+      "id": "zepilintra",
+      "name": "ZÉ PILINTRA"
     },
     {
-      "id": "shirou-super",
-      "name": "SHIROU SUPER",
       "character": "shiro",
       "content": {
         "files": 1,
@@ -524,11 +522,11 @@
         "sha256": "68404f5f9408eb7819dad70fef3e029f24a27a7788c9381ca3918e60ba418e31",
         "size": 1186347,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/shirou-super.zip"
-      }
+      },
+      "id": "shirou-super",
+      "name": "SHIROU SUPER"
     },
     {
-      "id": "maro-super",
-      "name": "MARO SUPER",
       "character": "maro",
       "content": {
         "files": 1,
@@ -539,11 +537,11 @@
         "sha256": "0f72a9cf2eaf4f36fcf2d64cc7a6bfcb91963be248598f118fe90d168dc11733",
         "size": 1132338,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/maro-super.zip"
-      }
+      },
+      "id": "maro-super",
+      "name": "MARO SUPER"
     },
     {
-      "id": "santino-anjo",
-      "name": "SANTINO ANJO",
       "character": "santino",
       "content": {
         "files": 1,
@@ -554,11 +552,11 @@
         "sha256": "a69d2235734059d712b653067e521bfd0fb4659614c5583dd527f1ff28dba50b",
         "size": 1174416,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/santino-anjo.zip"
-      }
+      },
+      "id": "santino-anjo",
+      "name": "SANTINO ANJO"
     },
     {
-      "id": "alok-super",
-      "name": "MANDELA",
       "character": "alok-despertado",
       "content": {
         "files": 1,
@@ -569,11 +567,11 @@
         "sha256": "6110ac4d74905c3ba4ea8d2a9c25aa4562d7bac93f59bbb7711fbd9cc4f3f4cc",
         "size": 1124320,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/alok-super.zip"
-      }
+      },
+      "id": "alok-super",
+      "name": "MANDELA"
     },
     {
-      "id": "ryden-super",
-      "name": "RYDEN SUPER",
       "character": "ryden",
       "content": {
         "files": 1,
@@ -584,11 +582,11 @@
         "sha256": "12286653ca5b8192380dfed02eee1d0635a82ca7e5ce43b0651c9289587974a4",
         "size": 906733,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/ryden-super.zip"
-      }
+      },
+      "id": "ryden-super",
+      "name": "RYDEN SUPER"
     },
     {
-      "id": "ignis-skin1",
-      "name": "IGNIS SKIN 1",
       "character": "ignis",
       "content": {
         "files": 1,
@@ -599,11 +597,11 @@
         "sha256": "97392be48c0b37b759294c35125780eff40bc59b4a71ef45ed264dd19bc975dd",
         "size": 1547412,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/ignis-skin1.zip"
-      }
+      },
+      "id": "ignis-skin1",
+      "name": "IGNIS SKIN 1"
     },
     {
-      "id": "ignis-skin2",
-      "name": "IGNIS SKIN 2",
       "character": "ignis",
       "content": {
         "files": 1,
@@ -614,11 +612,11 @@
         "sha256": "fd9138549e01b26bf612419a13b9006aaca30d8863fe53e38e4cc1522d9125e3",
         "size": 1446646,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/ignis-skin2.zip"
-      }
+      },
+      "id": "ignis-skin2",
+      "name": "IGNIS SKIN 2"
     },
     {
-      "id": "ignis-skin3",
-      "name": "IGNIS SKIN 3",
       "character": "ignis",
       "content": {
         "files": 1,
@@ -629,11 +627,11 @@
         "sha256": "382d2070463ab4bef704e91c9414bb852fc697cf4b5c184c5bef38fe34a8179c",
         "size": 1549089,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/ignis-skin3.zip"
-      }
+      },
+      "id": "ignis-skin3",
+      "name": "IGNIS SKIN 3"
     },
     {
-      "id": "ignis-skin4",
-      "name": "IGNIS SKIN 4",
       "character": "ignis",
       "content": {
         "files": 1,
@@ -644,11 +642,11 @@
         "sha256": "a3b8afcbbaddcb25da046c4e5be318af5789c6b575a829aba018a4c518198167",
         "size": 1428441,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/ignis-skin4.zip"
-      }
+      },
+      "id": "ignis-skin4",
+      "name": "IGNIS SKIN 4"
     },
     {
-      "id": "santino-skin5",
-      "name": "SANTINO SKIN 5",
       "character": "santino",
       "content": {
         "files": 1,
@@ -659,7 +657,9 @@
         "sha256": "f8fab2b592d880a5303febae93af986cb64f926b7c6adba038aef1f9a0328104",
         "size": 1012666,
         "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/santino-skin5.zip"
-      }
+      },
+      "id": "santino-skin5",
+      "name": "SANTINO SKIN 5"
     }
   ]
 }
