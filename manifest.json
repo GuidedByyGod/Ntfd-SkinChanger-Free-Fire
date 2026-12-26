@@ -1,1 +1,665 @@
-{"manifest_version":1,"presets":[{"character":"maro","content":{"files":2,"folder":"gameassetbundles","total_size":3644838},"download":{"sha256":"46216ac247c3456bc3d92c81cb7e240a9da3dbe3c29c4f3cf17737ef4d2a472d","size":2655843,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ben10.zip"},"id":"ben10","name":"BEN 10"},{"character":"ignis","content":{"files":2,"folder":"gameassetbundles","total_size":3644838},"download":{"sha256":"e732afa9c7603c201524f93126db1985d676cd2f4b94c6838a0eae0be52f9297","size":2655843,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/subway.zip"},"id":"subway","name":"SUBWAY SURFERS"},{"character":"kamir","content":{"files":1,"folder":"gameassetbundles","total_size":1568065},"download":{"sha256":"c2c4ed805e05ba8082ef8ed8013d202894b5c75b8e9a0d1bd747cd3c2ac9ce8f","size":1385275,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/goku.zip"},"id":"goku","name":"GOKU"},{"character":"santino","content":{"files":1,"folder":"gameassetbundles","total_size":1481906},"download":{"sha256":"81bcb05f70a2aa382fa6539aaeedf004a989d9b5b566c5abf55efae850ff8038","size":1141356,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/instaplay1.zip"},"id":"instaplay1","name":"INSTA PLAYER 1"},{"character":"maro","content":{"files":1,"folder":"gameassetbundles","total_size":1864876},"download":{"sha256":"34b6a0c7b277c38f30c42bb594af17507d449c2145dc9b1204cbffbef5a6fc77","size":1356719,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/instaplay2.zip"},"id":"instaplay2","name":"INSTA PLAYER 2"},{"character":"ignis","content":{"files":1,"folder":"gameassetbundles","total_size":1779962},"download":{"sha256":"d892381cdb0948e2019da0825d14b692ce3ecf2af3ef1bc58c8f441c4d4de89f","size":1780390,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/instaplay3.zip"},"id":"instaplay3","name":"INSTA PLAYER 3"},{"character":"santino","content":{"files":1,"folder":"gameassetbundles","total_size":1481906},"download":{"sha256":"8564ef32d8fe18bd7c8b5b2695139453ba5e5a9ab975fa87106941ea42807532","size":1080467,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/instaplay4.zip"},"id":"instaplay4","name":"INSTA PLAYER 4"},{"character":"maro","content":{"files":1,"folder":"gameassetbundles","total_size":1864876},"download":{"sha256":"ed30d5b0b6139b644e36a0396128426ecebcb7cc3577e4995fac6aabb4460a66","size":1865304,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/jax.zip"},"id":"jax","name":"JAX"},{"character":"maro","content":{"files":1,"folder":"gameassetbundles","total_size":1864876},"download":{"sha256":"8435c54e51a8b4fbbffb15726b25a9b608096336d5bd4e6cf90bae00e410473b","size":1200026,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/sigma.zip"},"id":"sigma","name":"SIGMA"},{"character":"shiro","content":{"files":1,"folder":"gameassetbundles","total_size":1411943},"download":{"sha256":"7a07a3da927f36ff81ba49abab04573aeacebce81e4e7f6ab4291ffdf51c1554","size":703242,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/steve.zip"},"id":"steve","name":"STEVE"},{"character":"ryden","content":{"files":1,"folder":"gameassetbundles","total_size":1557333},"download":{"sha256":"ff4c22bbb6ede1c43af186eb8e1fae593366af11cb0e880a2dbbbe18201563de","size":1095868,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/suesa.zip"},"id":"suesa","name":"SUESA"},{"character":"ryden","content":{"files":1,"folder":"gameassetbundles","total_size":1557333},"download":{"sha256":"ad1efe62168b4191bc26353a7098de9d40fa60feb7df5fead755ca307eda6db6","size":1078165,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/wesszn1.zip"},"id":"wesszn1","name":"WESSZN 1"},{"character":"ryden","content":{"files":1,"folder":"gameassetbundles","total_size":1557333},"download":{"sha256":"fca3d61759685541fa39231874ee932d3328d061fd78289a1e62cac9f224ebb0","size":1105610,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/wesszn2.zip"},"id":"wesszn2","name":"WESSZN 2"},{"character":"luqueta","content":{"files":1,"folder":"gameassetbundles","total_size":1202382},"download":{"sha256":"ef6c2cd9ab4fcde61f8129e2fc774ff00d2fae933d88cde209b878b23c576ec9","size":888498,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/freestyle1.zip"},"id":"freestyle1","name":"FREESTYLE 1"},{"character":"ignis","content":{"files":1,"folder":"gameassetbundles","total_size":1779962},"download":{"sha256":"682636dd3df56bd0f5c50c6f967b4fcd88b6f4ceefa3265e70a2601f8f26cd29","size":1594594,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/freestyle2.zip"},"id":"freestyle2","name":"FREESTYLE 2"},{"character":"luqueta","content":{"files":1,"folder":"gameassetbundles","total_size":1557333},"download":{"sha256":"0e47b5dac7dcd1a602fbabb4ca2932b2265b8ee6aec084060367b37d5177660c","size":1078165,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/freestyle3.zip"},"id":"freestyle3","name":"FREESTYLE 3"},{"character":"maro","content":{"files":5,"folder":"gameassetbundles","total_size":7932311},"download":{"sha256":"90d052daa1da1d01c21320647525ef8ca990457aefedd98d0e016830144e5650","size":5211319,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/mandela.zip"},"id":"mandela","name":"MANDELA"},{"character":"shiro","content":{"files":5,"folder":"gameassetbundles","total_size":7932311},"download":{"sha256":"372f16b2b585ccfdd4c1163b850f9eed0c43211cdb6b02421ba39603eb0a18c0","size":5211319,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ap1.zip"},"id":"ap1","name":"AP 1"},{"character":"luqueta","content":{"files":5,"folder":"gameassetbundles","total_size":7932311},"download":{"sha256":"1cc1d8c2841665884272fe0eb40c21a3a427699a204038ca1b158286693400cb","size":5211319,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ap2.zip"},"id":"ap2","name":"AP 2"},{"character":"ryden","content":{"files":5,"folder":"gameassetbundles","total_size":7932311},"download":{"sha256":"428343ffcaccc08f5c1fc29f4667baf940b72e73fdc8b586e8edf907afeac19b","size":5211319,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/two9.zip"},"id":"two9","name":"TWO9"},{"character":"shiro","content":{"files":1,"folder":"gameassetbundles","total_size":1411943},"download":{"sha256":"21a2f7a94c33ecb5ac224e3f583adc9f9a6e287bd76b0abacc72af0637242701","size":1052688,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/spiderman.zip"},"id":"spiderman","name":"SPIDER MAN"},{"character":"shiro","content":{"files":1,"folder":"gameassetbundles","total_size":1411943},"download":{"sha256":"b20b7f5b8d617bfb9186efd658d14c8924637c079f504132743beae293da6672","size":503327,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/neymarjr.zip"},"id":"neymarjr","name":"NEYMAR JR"},{"character":"shiro","content":{"files":1,"folder":"gameassetbundles","total_size":1411943},"download":{"sha256":"7e9d9a64d0e3056b0727ea4223e54e14a3d58f0b69ebc482d6990e1949d21c0d","size":1278985,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/goku4k.zip"},"id":"goku4k","name":"GOKU 4K"},{"character":"maro","content":{"files":2008,"folder":"ImageCache","total_size":19867327},"download":{"sha256":"30a90050480b143e00edcf380fcfff648d1670cb33664487b41876e310bcd7f1","size":16478290,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/banner-angelical.zip"},"id":"banner-angelical","name":"BANNER ANGELICAL"},{"id":"yuri22","name":"YURI 22","character":"luqueta","content":{"files":1,"folder":"gameassetbundles","total_size":1202382},"download":{"sha256":"e77612d372bcd274a7fa5026b052225627ba593c5c3593bc88bc3d168cd474b3","size":1200966,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/yuri22.zip"}},{"character":"alok-despertado","content":{"files":1,"folder":"gameassetbundles","total_size":1895777},"download":{"sha256":"daaa82ef57b55eab1d1e83b4fa6641c757c81d820435966dab12e7c91acf066d","size":1317036,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/bocade09.zip"},"id":"bocade09","name":"BOCA DE 09"},{"character":"shiro","content":{"files":1,"folder":"gameassetbundles","total_size":1411943},"download":{"sha256":"801e878e62203960f50333c336d4d2eba7f6d3db16be516adcbe0ab8869381a1","size":759830,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/pantera.zip"},"id":"pantera","name":"PANTERA COR DE ROSA"},{"character":"shiro","content":{"files":1,"folder":"gameassetbundles","total_size":1411943},"download":{"sha256":"89b1c172e420baf22984688798634163231151cda72332360d959ac8b1eb6af2","size":1144280,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/finn.zip"},"id":"finn","name":"FINN"},{"character":"alok","content":{"files":1,"folder":"gameassetbundles","total_size":1895777},"download":{"sha256":"68e78b7592175623cd285bcf6ba999b13428007974a206482f43c1faefb6169f","size":951626,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/cj.zip"},"id":"cj","name":"CJ"},{"id":"messi","name":"MESSI","character":"luqueta","content":{"files":1,"folder":"gameassetbundles","total_size":1202382},"download":{"sha256":"55e2a1166b5c5868fd7a1653a748a6271ab96b41147757d6f1b0e5c8db6f4b41","size":978135,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/messi.zip"}},{"character":"shiro","content":{"files":1,"folder":"gameassetbundles","total_size":1411943},"download":{"sha256":"4808e276609962dd399776c00625dc9f619e79ef0084b1c4698163ff184b4019","size":1080965,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/alokpica.zip"},"id":"alokpica","name":"ALOK PICA"},{"id":"bolsonaro","name":"BOLSONARO","character":"luqueta","content":{"files":1,"folder":"gameassetbundles","total_size":1202382},"download":{"sha256":"723e9994b7e6f98486ebad8bae0f822a2cb991346b4822a146a67aabf72053d9","size":1200101,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/bolsonaro.zip"}},{"character":"shiro","content":{"files":1,"folder":"gameassetbundles","total_size":1411943},"download":{"sha256":"ff0f836cd40e61546deed1db7619a0554f9bf993dd42d33888f0f2d9089fbfdf","size":1234125,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/lulapicanha.zip"},"id":"lulapicanha","name":"LULA PICANHA"},{"id":"zepilintra","name":"ZÉ PILINTRA","character":"luqueta","content":{"files":1,"folder":"gameassetbundles","total_size":1202382},"download":{"sha256":"9eb1717212afc8f5630f03ea70a569c82f4c11a88dd1103666d5d9c4b3bcdaa4","size":1202370,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/zepilintra.zip"}},{"id":"shirou-super","name":"SHIROU SUPER","character":"shiro","content":{"files":1,"folder":"gameassetbundles","total_size":1411943},"download":{"sha256":"68404f5f9408eb7819dad70fef3e029f24a27a7788c9381ca3918e60ba418e31","size":1186347,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/shirou-super.zip"}},{"id":"maro-super","name":"MARO SUPER","character":"maro","content":{"files":1,"folder":"gameassetbundles","total_size":1864876},"download":{"sha256":"0f72a9cf2eaf4f36fcf2d64cc7a6bfcb91963be248598f118fe90d168dc11733","size":1132338,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/maro-super.zip"}},{"id":"santino-anjo","name":"SANTINO ANJO","character":"santino","content":{"files":1,"folder":"gameassetbundles","total_size":1481906},"download":{"sha256":"a69d2235734059d712b653067e521bfd0fb4659614c5583dd527f1ff28dba50b","size":1174416,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/santino-anjo.zip"}},{"id":"alok-super","name":"ALOK DESPERTADO","character":"alok-despertado","content":{"files":1,"folder":"gameassetbundles","total_size":1895777},"download":{"sha256":"6110ac4d74905c3ba4ea8d2a9c25aa4562d7bac93f59bbb7711fbd9cc4f3f4cc","size":1124320,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/alok-super.zip"}},{"id":"ryden-super","name":"RYDEN SUPER","character":"ryden","content":{"files":1,"folder":"gameassetbundles","total_size":1557333},"download":{"sha256":"12286653ca5b8192380dfed02eee1d0635a82ca7e5ce43b0651c9289587974a4","size":906733,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ryden-super.zip"}},{"id":"ignis-skin1","name":"IGNIS SKIN 1","character":"ignis","content":{"files":1,"folder":"gameassetbundles","total_size":1779962},"download":{"sha256":"97392be48c0b37b759294c35125780eff40bc59b4a71ef45ed264dd19bc975dd","size":1547412,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ignis-skin1.zip"}},{"id":"ignis-skin2","name":"IGNIS SKIN 2","character":"ignis","content":{"files":1,"folder":"gameassetbundles","total_size":1779962},"download":{"sha256":"fd9138549e01b26bf612419a13b9006aaca30d8863fe53e38e4cc1522d9125e3","size":1446646,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ignis-skin2.zip"}},{"id":"ignis-skin3","name":"IGNIS SKIN 3","character":"ignis","content":{"files":1,"folder":"gameassetbundles","total_size":1779962},"download":{"sha256":"382d2070463ab4bef704e91c9414bb852fc697cf4b5c184c5bef38fe34a8179c","size":1549089,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ignis-skin3.zip"}},{"id":"ignis-skin4","name":"IGNIS SKIN 4","character":"ignis","content":{"files":1,"folder":"gameassetbundles","total_size":1779962},"download":{"sha256":"a3b8afcbbaddcb25da046c4e5be318af5789c6b575a829aba018a4c518198167","size":1428441,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ignis-skin4.zip"}},{"id":"santino-skin5","name":"SANTINO SKIN 5","character":"santino","content":{"files":1,"folder":"gameassetbundles","total_size":1481906},"download":{"sha256":"f8fab2b592d880a5303febae93af986cb64f926b7c6adba038aef1f9a0328104","size":1012666,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/santino-skin5.zip"}},{"id":"kairos-gojo","name":"KAIROS GOJO","character":"kairos","content":{"files":1,"folder":"gameassetbundles","total_size":1919148},"download":{"sha256":"cdc5f30b8ce1d355c3e57a1736e76eeaae2cd05838c7d5f19bfaf542d203a8c0","size":1391350,"url":"https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/kairos-gojo.zip"}}]}
+{
+  "manifest_version": 1,
+  "presets": [
+    {
+      "character": "maro",
+      "content": {
+        "files": 2,
+        "folder": "gameassetbundles",
+        "total_size": 3644838
+      },
+      "download": {
+        "sha256": "46216ac247c3456bc3d92c81cb7e240a9da3dbe3c29c4f3cf17737ef4d2a472d",
+        "size": 2655843,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ben10.zip"
+      },
+      "id": "ben10",
+      "name": "BEN 10"
+    },
+    {
+      "character": "ignis",
+      "content": {
+        "files": 2,
+        "folder": "gameassetbundles",
+        "total_size": 3644838
+      },
+      "download": {
+        "sha256": "e732afa9c7603c201524f93126db1985d676cd2f4b94c6838a0eae0be52f9297",
+        "size": 2655843,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/subway.zip"
+      },
+      "id": "subway",
+      "name": "SUBWAY SURFERS"
+    },
+    {
+      "character": "kamir",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1568065
+      },
+      "download": {
+        "sha256": "c2c4ed805e05ba8082ef8ed8013d202894b5c75b8e9a0d1bd747cd3c2ac9ce8f",
+        "size": 1385275,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/goku.zip"
+      },
+      "id": "goku",
+      "name": "GOKU"
+    },
+    {
+      "character": "santino",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1481906
+      },
+      "download": {
+        "sha256": "81bcb05f70a2aa382fa6539aaeedf004a989d9b5b566c5abf55efae850ff8038",
+        "size": 1141356,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/instaplay1.zip"
+      },
+      "id": "instaplay1",
+      "name": "INSTA PLAYER 1"
+    },
+    {
+      "character": "maro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1864876
+      },
+      "download": {
+        "sha256": "34b6a0c7b277c38f30c42bb594af17507d449c2145dc9b1204cbffbef5a6fc77",
+        "size": 1356719,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/instaplay2.zip"
+      },
+      "id": "instaplay2",
+      "name": "INSTA PLAYER 2"
+    },
+    {
+      "character": "ignis",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1779962
+      },
+      "download": {
+        "sha256": "d892381cdb0948e2019da0825d14b692ce3ecf2af3ef1bc58c8f441c4d4de89f",
+        "size": 1780390,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/instaplay3.zip"
+      },
+      "id": "instaplay3",
+      "name": "INSTA PLAYER 3"
+    },
+    {
+      "character": "santino",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1481906
+      },
+      "download": {
+        "sha256": "8564ef32d8fe18bd7c8b5b2695139453ba5e5a9ab975fa87106941ea42807532",
+        "size": 1080467,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/instaplay4.zip"
+      },
+      "id": "instaplay4",
+      "name": "INSTA PLAYER 4"
+    },
+    {
+      "character": "maro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1864876
+      },
+      "download": {
+        "sha256": "ed30d5b0b6139b644e36a0396128426ecebcb7cc3577e4995fac6aabb4460a66",
+        "size": 1865304,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/jax.zip"
+      },
+      "id": "jax",
+      "name": "JAX"
+    },
+    {
+      "character": "maro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1864876
+      },
+      "download": {
+        "sha256": "8435c54e51a8b4fbbffb15726b25a9b608096336d5bd4e6cf90bae00e410473b",
+        "size": 1200026,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/sigma.zip"
+      },
+      "id": "sigma",
+      "name": "SIGMA"
+    },
+    {
+      "character": "shiro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1411943
+      },
+      "download": {
+        "sha256": "7a07a3da927f36ff81ba49abab04573aeacebce81e4e7f6ab4291ffdf51c1554",
+        "size": 703242,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/steve.zip"
+      },
+      "id": "steve",
+      "name": "STEVE"
+    },
+    {
+      "character": "ryden",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1557333
+      },
+      "download": {
+        "sha256": "ff4c22bbb6ede1c43af186eb8e1fae593366af11cb0e880a2dbbbe18201563de",
+        "size": 1095868,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/suesa.zip"
+      },
+      "id": "suesa",
+      "name": "SUESA"
+    },
+    {
+      "character": "ryden",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1557333
+      },
+      "download": {
+        "sha256": "ad1efe62168b4191bc26353a7098de9d40fa60feb7df5fead755ca307eda6db6",
+        "size": 1078165,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/wesszn1.zip"
+      },
+      "id": "wesszn1",
+      "name": "WESSZN 1"
+    },
+    {
+      "character": "ryden",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1557333
+      },
+      "download": {
+        "sha256": "fca3d61759685541fa39231874ee932d3328d061fd78289a1e62cac9f224ebb0",
+        "size": 1105610,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/wesszn2.zip"
+      },
+      "id": "wesszn2",
+      "name": "WESSZN 2"
+    },
+    {
+      "character": "luqueta",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1202382
+      },
+      "download": {
+        "sha256": "ef6c2cd9ab4fcde61f8129e2fc774ff00d2fae933d88cde209b878b23c576ec9",
+        "size": 888498,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/freestyle1.zip"
+      },
+      "id": "freestyle1",
+      "name": "FREESTYLE 1"
+    },
+    {
+      "character": "ignis",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1779962
+      },
+      "download": {
+        "sha256": "682636dd3df56bd0f5c50c6f967b4fcd88b6f4ceefa3265e70a2601f8f26cd29",
+        "size": 1594594,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/freestyle2.zip"
+      },
+      "id": "freestyle2",
+      "name": "FREESTYLE 2"
+    },
+    {
+      "character": "luqueta",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1557333
+      },
+      "download": {
+        "sha256": "0e47b5dac7dcd1a602fbabb4ca2932b2265b8ee6aec084060367b37d5177660c",
+        "size": 1078165,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/freestyle3.zip"
+      },
+      "id": "freestyle3",
+      "name": "FREESTYLE 3"
+    },
+    {
+      "character": "maro",
+      "content": {
+        "files": 5,
+        "folder": "gameassetbundles",
+        "total_size": 7932311
+      },
+      "download": {
+        "sha256": "90d052daa1da1d01c21320647525ef8ca990457aefedd98d0e016830144e5650",
+        "size": 5211319,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/mandela.zip"
+      },
+      "id": "mandela",
+      "name": "MANDELA"
+    },
+    {
+      "character": "shiro",
+      "content": {
+        "files": 5,
+        "folder": "gameassetbundles",
+        "total_size": 7932311
+      },
+      "download": {
+        "sha256": "372f16b2b585ccfdd4c1163b850f9eed0c43211cdb6b02421ba39603eb0a18c0",
+        "size": 5211319,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ap1.zip"
+      },
+      "id": "ap1",
+      "name": "AP 1"
+    },
+    {
+      "character": "luqueta",
+      "content": {
+        "files": 5,
+        "folder": "gameassetbundles",
+        "total_size": 7932311
+      },
+      "download": {
+        "sha256": "1cc1d8c2841665884272fe0eb40c21a3a427699a204038ca1b158286693400cb",
+        "size": 5211319,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ap2.zip"
+      },
+      "id": "ap2",
+      "name": "AP 2"
+    },
+    {
+      "character": "ryden",
+      "content": {
+        "files": 5,
+        "folder": "gameassetbundles",
+        "total_size": 7932311
+      },
+      "download": {
+        "sha256": "428343ffcaccc08f5c1fc29f4667baf940b72e73fdc8b586e8edf907afeac19b",
+        "size": 5211319,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/two9.zip"
+      },
+      "id": "two9",
+      "name": "TWO9"
+    },
+    {
+      "character": "shiro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1411943
+      },
+      "download": {
+        "sha256": "21a2f7a94c33ecb5ac224e3f583adc9f9a6e287bd76b0abacc72af0637242701",
+        "size": 1052688,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/spiderman.zip"
+      },
+      "id": "spiderman",
+      "name": "SPIDER MAN"
+    },
+    {
+      "character": "shiro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1411943
+      },
+      "download": {
+        "sha256": "b20b7f5b8d617bfb9186efd658d14c8924637c079f504132743beae293da6672",
+        "size": 503327,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/neymarjr.zip"
+      },
+      "id": "neymarjr",
+      "name": "NEYMAR JR"
+    },
+    {
+      "character": "shiro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1411943
+      },
+      "download": {
+        "sha256": "7e9d9a64d0e3056b0727ea4223e54e14a3d58f0b69ebc482d6990e1949d21c0d",
+        "size": 1278985,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/goku4k.zip"
+      },
+      "id": "goku4k",
+      "name": "GOKU 4K"
+    },
+    {
+      "character": "maro",
+      "content": {
+        "files": 2008,
+        "folder": "ImageCache",
+        "total_size": 19867327
+      },
+      "download": {
+        "sha256": "30a90050480b143e00edcf380fcfff648d1670cb33664487b41876e310bcd7f1",
+        "size": 16478290,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/banner-angelical.zip"
+      },
+      "id": "banner-angelical",
+      "name": "BANNER ANGELICAL"
+    },
+    {
+      "id": "yuri22",
+      "name": "YURI 22",
+      "character": "luqueta",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1202382
+      },
+      "download": {
+        "sha256": "e77612d372bcd274a7fa5026b052225627ba593c5c3593bc88bc3d168cd474b3",
+        "size": 1200966,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/yuri22.zip"
+      }
+    },
+    {
+      "character": "alok-despertado",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1895777
+      },
+      "download": {
+        "sha256": "daaa82ef57b55eab1d1e83b4fa6641c757c81d820435966dab12e7c91acf066d",
+        "size": 1317036,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/bocade09.zip"
+      },
+      "id": "bocade09",
+      "name": "BOCA DE 09"
+    },
+    {
+      "character": "shiro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1411943
+      },
+      "download": {
+        "sha256": "801e878e62203960f50333c336d4d2eba7f6d3db16be516adcbe0ab8869381a1",
+        "size": 759830,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/pantera.zip"
+      },
+      "id": "pantera",
+      "name": "PANTERA COR DE ROSA"
+    },
+    {
+      "character": "shiro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1411943
+      },
+      "download": {
+        "sha256": "89b1c172e420baf22984688798634163231151cda72332360d959ac8b1eb6af2",
+        "size": 1144280,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/finn.zip"
+      },
+      "id": "finn",
+      "name": "FINN"
+    },
+    {
+      "character": "alok",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1895777
+      },
+      "download": {
+        "sha256": "68e78b7592175623cd285bcf6ba999b13428007974a206482f43c1faefb6169f",
+        "size": 951626,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/cj.zip"
+      },
+      "id": "cj",
+      "name": "CJ"
+    },
+    {
+      "id": "messi",
+      "name": "MESSI",
+      "character": "luqueta",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1202382
+      },
+      "download": {
+        "sha256": "55e2a1166b5c5868fd7a1653a748a6271ab96b41147757d6f1b0e5c8db6f4b41",
+        "size": 978135,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/messi.zip"
+      }
+    },
+    {
+      "character": "shiro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1411943
+      },
+      "download": {
+        "sha256": "4808e276609962dd399776c00625dc9f619e79ef0084b1c4698163ff184b4019",
+        "size": 1080965,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/alokpica.zip"
+      },
+      "id": "alokpica",
+      "name": "ALOK PICA"
+    },
+    {
+      "id": "bolsonaro",
+      "name": "BOLSONARO",
+      "character": "luqueta",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1202382
+      },
+      "download": {
+        "sha256": "723e9994b7e6f98486ebad8bae0f822a2cb991346b4822a146a67aabf72053d9",
+        "size": 1200101,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/bolsonaro.zip"
+      }
+    },
+    {
+      "character": "shiro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1411943
+      },
+      "download": {
+        "sha256": "ff0f836cd40e61546deed1db7619a0554f9bf993dd42d33888f0f2d9089fbfdf",
+        "size": 1234125,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/lulapicanha.zip"
+      },
+      "id": "lulapicanha",
+      "name": "LULA PICANHA"
+    },
+    {
+      "id": "zepilintra",
+      "name": "ZÉ PILINTRA",
+      "character": "luqueta",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1202382
+      },
+      "download": {
+        "sha256": "9eb1717212afc8f5630f03ea70a569c82f4c11a88dd1103666d5d9c4b3bcdaa4",
+        "size": 1202370,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/zepilintra.zip"
+      }
+    },
+    {
+      "id": "shirou-super",
+      "name": "SHIROU SUPER",
+      "character": "shiro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1411943
+      },
+      "download": {
+        "sha256": "68404f5f9408eb7819dad70fef3e029f24a27a7788c9381ca3918e60ba418e31",
+        "size": 1186347,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/shirou-super.zip"
+      }
+    },
+    {
+      "id": "maro-super",
+      "name": "MARO SUPER",
+      "character": "maro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1864876
+      },
+      "download": {
+        "sha256": "0f72a9cf2eaf4f36fcf2d64cc7a6bfcb91963be248598f118fe90d168dc11733",
+        "size": 1132338,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/maro-super.zip"
+      }
+    },
+    {
+      "id": "santino-anjo",
+      "name": "SANTINO ANJO",
+      "character": "santino",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1481906
+      },
+      "download": {
+        "sha256": "a69d2235734059d712b653067e521bfd0fb4659614c5583dd527f1ff28dba50b",
+        "size": 1174416,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/santino-anjo.zip"
+      }
+    },
+    {
+      "id": "alok-super",
+      "name": "MANDELA",
+      "character": "alok-despertado",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1895777
+      },
+      "download": {
+        "sha256": "6110ac4d74905c3ba4ea8d2a9c25aa4562d7bac93f59bbb7711fbd9cc4f3f4cc",
+        "size": 1124320,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/alok-super.zip"
+      }
+    },
+    {
+      "id": "ryden-super",
+      "name": "RYDEN SUPER",
+      "character": "ryden",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1557333
+      },
+      "download": {
+        "sha256": "12286653ca5b8192380dfed02eee1d0635a82ca7e5ce43b0651c9289587974a4",
+        "size": 906733,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ryden-super.zip"
+      }
+    },
+    {
+      "id": "ignis-skin1",
+      "name": "IGNIS SKIN 1",
+      "character": "ignis",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1779962
+      },
+      "download": {
+        "sha256": "97392be48c0b37b759294c35125780eff40bc59b4a71ef45ed264dd19bc975dd",
+        "size": 1547412,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ignis-skin1.zip"
+      }
+    },
+    {
+      "id": "ignis-skin2",
+      "name": "IGNIS SKIN 2",
+      "character": "ignis",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1779962
+      },
+      "download": {
+        "sha256": "fd9138549e01b26bf612419a13b9006aaca30d8863fe53e38e4cc1522d9125e3",
+        "size": 1446646,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ignis-skin2.zip"
+      }
+    },
+    {
+      "id": "ignis-skin3",
+      "name": "IGNIS SKIN 3",
+      "character": "ignis",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1779962
+      },
+      "download": {
+        "sha256": "382d2070463ab4bef704e91c9414bb852fc697cf4b5c184c5bef38fe34a8179c",
+        "size": 1549089,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ignis-skin3.zip"
+      }
+    },
+    {
+      "id": "ignis-skin4",
+      "name": "IGNIS SKIN 4",
+      "character": "ignis",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1779962
+      },
+      "download": {
+        "sha256": "a3b8afcbbaddcb25da046c4e5be318af5789c6b575a829aba018a4c518198167",
+        "size": 1428441,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/ignis-skin4.zip"
+      }
+    },
+    {
+      "id": "santino-skin5",
+      "name": "SANTINO SKIN 5",
+      "character": "santino",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1481906
+      },
+      "download": {
+        "sha256": "f8fab2b592d880a5303febae93af986cb64f926b7c6adba038aef1f9a0328104",
+        "size": 1012666,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/comboxrc-skins/main/skins/santino-skin5.zip"
+      }
+    }
+  ]
+}
