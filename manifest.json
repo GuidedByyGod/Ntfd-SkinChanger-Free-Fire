@@ -660,6 +660,21 @@
       },
       "id": "santino-skin5",
       "name": "SANTINO SKIN 5"
+    },
+    {
+      "character": "maro",
+      "content": {
+        "files": 1,
+        "folder": "gameassetbundles",
+        "total_size": 1864876
+      },
+      "download": {
+        "sha256": "03304f814040e35a13242e6b3c916f801f4cbb99bf8326f8d447a2a9ece75c32",
+        "size": 1865304,
+        "url": "https://raw.githubusercontent.com/GuidedByyGod/Ntfd-SkinChanger-Free-Fire/main/skins/mordecai.zip"
+      },
+      "id": "mordecai",
+      "name": "MORDECAI"
     }
   ]
 }
